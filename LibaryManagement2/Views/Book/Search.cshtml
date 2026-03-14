@@ -1,0 +1,52 @@
+﻿@model IEnumerable<LibaryManagement2.Models.Book>
+@{
+    ViewBag.Title = "Search";
+}
+
+<h2>Search</h2>
+<form method="get" action="@Url.Action("Search", "Book")">
+    <label for="searchTerm">Search Term:</label>
+    <input type="text" id="searchTerm" name="searchTerm" required />
+
+    <label for="searchType">Search By:</label>
+    <select id="searchType" name="searchType" required>
+        <option value="Title">Title</option>
+        <option value="Author">Author</option>
+        <option value="ISBN">ISBN</option>
+    </select>
+
+    <input type="submit" value="Search" />
+</form>
+
+@if (Model != null && Model.Any())
+{
+    <table>
+        <thead>
+            <tr>
+                <th>Book ID</th>
+                <th>Title</th>
+                <th>Author</th>
+                <th>ISBN</th>
+                <th>Publication Year</th>
+                <th>Available</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var book in Model)
+            {
+                <tr>
+                    <td>@book.BookID</td>
+                    <td>@book.Title</td>
+                    <td>@book.Author</td>
+                    <td>@book.ISBN</td>
+                    <td>@book.PublicationYear</td>
+                    <td>@book.Available</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <p>No results found.</p>
+}
