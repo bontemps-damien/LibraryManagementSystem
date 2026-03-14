@@ -1,6 +1,6 @@
 # Library Management System
 
-A simple **Library Management System** built with **.NET, C#, HTML, and CSS**.
+A simple **Library Management System** built with **.NET, C#, HTML, JavaScript and CSS**.
 
 ## Features
 
@@ -24,5 +24,5 @@ A simple **Library Management System** built with **.NET, C#, HTML, and CSS**.
 
 ### Technologies
 - Backend: **C# (.NET Framework or .NET Core)**
-- Frontend: **HTML, CSS**
+- Frontend: **HTML, CSS, JavaScript **
 - Database: **SQL Server** (or local DB)
